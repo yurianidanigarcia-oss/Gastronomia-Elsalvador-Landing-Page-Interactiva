@@ -225,7 +225,7 @@
     }
 
     /* ===== NOSOTROS ===== */
-    #nosotros { background: var(--blanco); }
+    #nosotros { background: #b2dacc; }
 
     .nosotros-grid {
       display: grid;
