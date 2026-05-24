@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores de El Salvador</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <a href="#inicio" class="nav-logo">🌽 Sabores SV</a>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#servicios">Experiencias</a></li>
+      <li><a href="#contacto">Reservar</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio"    onclick="closeMobileMenu()">Inicio</a>
+    <a href="#nosotros"  onclick="closeMobileMenu()">Nosotros</a>
+    <a href="#servicios" onclick="closeMobileMenu()">Experiencias</a>
+    <a href="#contacto"  onclick="closeMobileMenu()">Reservar</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio">
+    <div class="hero-content">
+      <span class="hero-badge">🇸🇻 Gastronomía Auténtica</span>
+      <h1>El Sabor que <span>nos une</span></h1>
+      <p>Descubre la riqueza culinaria de El Salvador: pupusas, tamales, yuca frita y mucho más, preparados con recetas heredadas generación tras generación.</p>
+      <a href="#servicios" class="btn-cta">Explorar experiencias &darr;</a>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section id="nosotros">
+    <div class="nosotros-grid">
+      <div class="nosotros-img reveal">
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80"
+          alt="Platos típicos salvadoreños"
+        />
+        <span class="badge-abs">Desde 1998</span>
+      </div>
+      <div class="nosotros-text reveal">
+        <p class="section-label">Quiénes somos</p>
+        <h2 class="section-title">Una pasión que nació en el comal</h2>
+        <p>Sabores SV es un proyecto culinario dedicado a preservar y difundir la gastronomía tradicional de El Salvador. Nuestro equipo de cocineros y chefs salvadoreños trabaja cada día para llevar a tu mesa los sabores más auténticos del país.</p>
+        <p>Desde el humo del comal en el que se cuecen las pupusas hasta el dulce aroma de los atoles en las mañanas frías, creemos que la comida es el alma de nuestra cultura.</p>
+        <p>Ofrecemos clases de cocina, eventos gastronómicos y experiencias privadas diseñadas para que vivas El Salvador a través de sus sabores.</p>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-num">+30</span>
+            <span class="stat-label">Platillos típicos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">Chefs locales</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">+5k</span>
+            <span class="stat-label">Comensales felices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section id="servicios">
+    <div style="text-align:center; margin-bottom: .5rem;">
+      <p class="section-label">Lo que ofrecemos</p>
+      <h2 class="section-title">Experiencias Gastronómicas</h2>
+      <p class="section-sub" style="margin: 0 auto;">Cada servicio está pensado para que vivas la cultura salvadoreña desde el primer bocado.</p>
+    </div>
+
+    <div class="cards-grid">
+
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Clases de cocina" />
+        <div class="card-body">
+          <div class="card-icon">👩‍🍳</div>
+          <h3>Clases de Cocina</h3>
+          <p>Aprende a preparar pupusas, tamales de elote y curtido desde cero con nuestros chefs. Una experiencia práctica e íntima para grupos de hasta 10 personas.</p>
+          <span class="card-tag">TALLERES</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Cenas privadas" />
+        <div class="card-body">
+          <div class="card-icon">🍽️</div>
+          <h3>Cenas Privadas</h3>
+          <p>Organizamos cenas temáticas con menú degustación de 6 tiempos basado en recetas tradicionales de los 14 departamentos de El Salvador.</p>
+          <span class="card-tag">EVENTOS</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Tour gastronómico" />
+        <div class="card-body">
+          <div class="card-icon">🗺️</div>
+          <h3>Tours Gastronómicos</h3>
+          <p>Recorre mercados locales, pupuserías emblemáticas y comedores históricos de San Salvador guiado por nuestros expertos en cultura culinaria.</p>
+          <span class="card-tag">TOURS</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80" alt="Catering" />
+        <div class="card-body">
+          <div class="card-icon">🎉</div>
+          <h3>Catering Especial</h3>
+          <p>Llevamos la gastronomía salvadoreña a tus eventos corporativos, bodas y celebraciones familiares con menús personalizados y presentación impecable.</p>
+          <span class="card-tag">CATERING</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Recetario digital" />
+        <div class="card-body">
+          <div class="card-icon">📖</div>
+          <h3>Recetario Digital</h3>
+          <p>Accede a más de 80 recetas tradicionales en video, con ingredientes, paso a paso y los secretos que solo conocen las abuelas salvadoreñas.</p>
+          <span class="card-tag">DIGITAL</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80" alt="Caja de ingredientes" />
+        <div class="card-body">
+          <div class="card-icon">📦</div>
+          <h3>Caja de Ingredientes</h3>
+          <p>Recibe en tu puerta una caja mensual con ingredientes auténticos: loroco, masa nixtamalizada, quesillo y más, listos para cocinar en casa.</p>
+          <span class="card-tag">SUSCRIPCIÓN</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FORMULARIO ===== -->
+  <section id="contacto">
+    <div class="form-wrap">
+      <div class="form-info reveal">
+        <p class="section-label">Contáctanos</p>
+        <h2 class="section-title">Reserva tu experiencia</h2>
+        <p>¿Listo para descubrir la gastronomía salvadoreña? Completa el formulario y un miembro de nuestro equipo te contactará en menos de 24 horas para confirmar tu reservación.</p>
+        <div class="contact-items">
+          <div class="contact-item"><span>📍</span><span>San Salvador, El Salvador</span></div>
+          <div class="contact-item"><span>📞</span><span>+503 2200-1234</span></div>
+          <div class="contact-item"><span>✉️</span><span>hola@saboressv.com</span></div>
+          <div class="contact-item"><span>⏰</span><span>Lunes a Sábado, 8:00 AM – 6:00 PM</span></div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form id="reservaForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" placeholder="Tu nombre" />
+              <span class="error-msg" id="err-nombre"></span>
+            </div>
+            <div class="form-group">
+              <label for="apellido">Apellido *</label>
+              <input type="text" id="apellido" placeholder="Tu apellido" />
+              <span class="error-msg" id="err-apellido"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico *</label>
+            <input type="email" id="email" placeholder="correo@ejemplo.com" />
+            <span class="error-msg" id="err-email"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono *</label>
+            <input type="tel" id="telefono" placeholder="+503 0000-0000" />
+            <span class="error-msg" id="err-telefono"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="servicio">Servicio de interés *</label>
+            <select id="servicio">
+              <option value="">— Selecciona un servicio —</option>
+              <option value="clases">Clases de Cocina</option>
+              <option value="cena">Cena Privada</option>
+              <option value="tour">Tour Gastronómico</option>
+              <option value="catering">Catering Especial</option>
+              <option value="recetario">Recetario Digital</option>
+              <option value="caja">Caja de Ingredientes</option>
+            </select>
+            <span class="error-msg" id="err-servicio"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" placeholder="Cuéntanos más sobre tu solicitud, fecha deseada o número de personas..."></textarea>
+            <span class="error-msg" id="err-mensaje"></span>
+          </div>
+
+          <button type="submit" class="btn-submit">Enviar reservación →</button>
+          <div id="success-msg">✅ ¡Gracias! Tu reservación fue recibida. Te contactaremos pronto.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🌽 Sabores SV</h3>
+        <p>Preservamos y difundimos la gastronomía tradicional de El Salvador, conectando a las personas con la cultura a través del sabor.</p>
+        <div class="social-links">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">in</a>
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="TikTok">♪</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Experiencias</a></li>
+          <li><a href="#contacto">Reservar</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Clases de Cocina</a></li>
+          <li><a href="#servicios">Cenas Privadas</a></li>
+          <li><a href="#servicios">Tours Gastronómicos</a></li>
+          <li><a href="#servicios">Catering</a></li>
+          <li><a href="#servicios">Recetario Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Sabores SV — Todos los derechos reservados.</span>
+      <span>Desarrollado con ❤️ por el equipo Sabores SV &nbsp;|&nbsp; <a href="#contacto">Política de privacidad</a></span>
+    </div>
+  </footer>
+ <script src="main.js"></script>
+  
+</body>
+</html>
